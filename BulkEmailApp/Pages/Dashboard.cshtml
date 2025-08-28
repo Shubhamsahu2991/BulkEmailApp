@@ -1,0 +1,178 @@
+﻿@page
+@model DashboardModel
+@attribute [Microsoft.AspNetCore.Authorization.Authorize]
+
+@{
+    ViewData["Title"] = "Bulk Email Sender";
+}
+
+<div class="container mt-4">
+    <h2>📤 Send Bulk Email</h2>
+
+    @if (TempData["LoginSuccess"] != null)
+    {
+        <div class="alert alert-success mt-3">
+            @TempData["LoginSuccess"]
+        </div>
+    }
+    @if (Model.SuccessMessage != null)
+    {
+        <div class="alert alert-success mt-3">
+            @Model.SuccessMessage
+        </div>
+    }
+    @if (Model.ErrorMessage != null)
+    {
+        <div class="alert alert-danger mt-3">
+            @Model.ErrorMessage
+        </div>
+    }
+
+    <form method="post" enctype="multipart/form-data" class="card p-4 shadow-sm mt-3">
+        <div class="mb-3">
+            <label><i class="bi bi-card-text"></i> Select Template</label>
+            <select id="templateSelect" class="form-select" asp-for="SelectedTemplate">
+                <option value="">-- No Template --</option>
+                @foreach (var tpl in EmailTemplates.Templates.Keys)
+                {
+                    <option value="@tpl">@tpl</option>
+                }
+
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label><i class="bi bi-upload"></i> Import Email List (Excel .xlsx)</label>
+            <input type="file" class="form-control" asp-for="UploadFile" />
+        </div>
+
+        <div class="mb-3">
+            <label>Attachment Image (PNG/JPG)</label>
+            <input type="file" class="form-control" asp-for="AttachmentFile" accept="image/*" />
+        </div>
+
+        <div class="mb-3">
+            <label><i class="bi bi-people"></i> Recipient Emails (comma separated)</label>
+            <textarea id="emailsInput" class="form-control" asp-for="Emails" rows="3" placeholder="email1@example.com, email2@example.com"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label><i class="bi bi-envelope"></i> Subject</label>
+            <input id="subjectInput" class="form-control" asp-for="Subject" placeholder="Your email subject here" />
+        </div>
+
+        <div class="mb-3">
+            <label><i class="bi bi-file-text"></i> Body</label>
+            <textarea id="bodyInput" class="form-control" asp-for="Body" rows="5" placeholder="Write your message..."></textarea>
+        </div>
+
+        <!-- REVIEW & SEND BUTTON -->
+        <button type="button" id="reviewButton" class="btn btn-primary">
+            <i class="bi bi-eye"></i> Review & Send
+        </button>
+
+        <!-- Hidden submit button -->
+        <button type="submit" id="hiddenSubmitButton" style="display:none"></button>
+    </form>
+</div>
+
+<!-- MODAL FOR REVIEW -->
+<div class="modal fade" id="reviewModal" tabindex="-1" aria-labelledby="reviewModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="reviewModalLabel">Review Email Before Sending</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <h6><strong>Subject:</strong></h6>
+                <p id="previewSubject"></p>
+
+                <h6><strong>Body:</strong></h6>
+                <div id="previewBody" class="border p-2"></div>
+
+                <h6><strong>Recipients:</strong></h6>
+                <p id="previewRecipients"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Edit</button>
+                <button type="button" id="confirmSendButton" class="btn btn-success">
+                    <i class="bi bi-send"></i> Confirm Send
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Show loader on ANY form submit (including the hidden submit)
+        document.querySelectorAll("form").forEach(function (form) {
+            form.addEventListener("submit", function () {
+                document.getElementById("loaderOverlay").style.display = "flex";
+            });
+        });
+
+        // Show loader on link clicks (optional, for all navigation)
+        document.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function (e) {
+                const href = link.getAttribute("href");
+                if (
+                    href &&
+                    !href.startsWith("#") &&
+                    !link.hasAttribute("data-bs-toggle")
+                ) {
+                    document.getElementById("loaderOverlay").style.display = "flex";
+                }
+            });
+        });
+
+        // Review button shows modal
+        document.getElementById("reviewButton").addEventListener("click", function () {
+            const subject = document.getElementById("subjectInput").value.trim();
+            const body = document.getElementById("bodyInput").value.trim();
+            const recipients = document.getElementById("emailsInput").value.trim();
+
+            document.getElementById("previewSubject").innerText = subject || "(No Subject)";
+            document.getElementById("previewBody").innerHTML = body || "(No Body)";
+            document.getElementById("previewRecipients").innerText = recipients || "(No Recipients)";
+
+            const modal = new bootstrap.Modal(document.getElementById("reviewModal"));
+            modal.show();
+        });
+
+        // Confirm Send triggers hidden submit
+        document.getElementById("confirmSendButton").addEventListener("click", function () {
+            // Show loader right away
+            document.getElementById("loaderOverlay").style.display = "flex";
+            document.getElementById("hiddenSubmitButton").click();
+        });
+
+        // Template auto-fill
+        const templates = {
+            "Welcome": {
+                subject: "Welcome to Our Service",
+                body: "<h2>Welcome!</h2><p>Thank you for joining us.</p>"
+            },
+            "Promotion": {
+                subject: "Special Offer Just for You",
+                body: "<h2>Special Offer!</h2><p>Enjoy 20% off on your next order.</p>"
+            },
+            "ThankYou": {
+                subject: "Thank You",
+                body: "<h2>Thanks!</h2><p>We appreciate your business.</p>"
+            }
+        };
+
+        document.getElementById("templateSelect").addEventListener("change", function () {
+            const selected = this.value;
+            if (templates[selected]) {
+                document.getElementById("subjectInput").value = templates[selected].subject;
+                document.getElementById("bodyInput").value = templates[selected].body;
+            } else {
+                document.getElementById("subjectInput").value = "";
+                document.getElementById("bodyInput").value = "";
+            }
+        });
+    </script>
+}

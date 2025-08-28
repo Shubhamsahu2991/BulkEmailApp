@@ -1,0 +1,71 @@
+﻿@page
+@model BulkEmailApp.Pages.UserGuideModel
+@{
+    ViewData["Title"] = "User Guide";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="card shadow-sm p-4">
+        <h2 class="mb-4 text-center display-6">📘 How to Generate an SMTP App Password</h2>
+
+        <p class="text-muted text-center mb-4">
+            Follow these steps to enable 2-Step Verification and create an App Password for your email account.
+        </p>
+
+        <!-- STEP 1 -->
+        <div class="mb-4">
+            <h5 class="fw-bold">🔐 Step 1: Enable 2-Step Verification</h5>
+            <p>
+                Go to your Google Account’s <a href="https://myaccount.google.com/security" target="_blank">Security settings</a> and turn on 2-Step Verification.
+            </p>
+
+            <div class="text-center">
+                <img src="~/images/twoway.gif" alt="Two Way Verification GIF"
+                     class="img-fluid rounded border"
+                     style="max-width: 100%; height: auto; max-height: 350px;" />
+            </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="mb-4">
+            <h5 class="fw-bold">⚙️ Step 2: Go to 'App Passwords'</h5>
+            <p>
+                Once 2-Step is enabled, scroll down and click <strong>App Passwords</strong>.
+                You may be asked to log in again.
+            </p>
+            <div class="text-center">
+                <img src="~/images/app-password.png" class="img-fluid rounded shadow-sm border" alt="App Password Section" style="max-width: 100%;" />
+            </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="mb-4">
+            <h5 class="fw-bold">✍️ Step 3: Generate New Password</h5>
+            <p>
+                Select <strong>Mail</strong> as the app and <strong>Windows Computer</strong> as the device. Then click <strong>Generate</strong>.
+            </p>
+            <div class="text-center">
+                <img src="~/images/generate-app-password.png" class="img-fluid rounded shadow-sm border" alt="Generate App Password" style="max-width: 100%;" />
+            </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="mb-4">
+            <h5 class="fw-bold">📋 Step 4: Copy the Generated Password</h5>
+            <p>
+                Copy the 16-character password shown on the screen. This is what you'll use as the SMTP password in the login screen.
+            </p>
+            <div class="text-center">
+                <img src="~/images/copy-password.png" class="img-fluid rounded shadow-sm border" alt="Copy App Password" style="max-width: 100%;" />
+            </div>
+        </div>
+
+        <div class="alert alert-info text-center mt-4">
+            👉 Paste this password in the <strong>SMTP Password</strong> field during login.
+        </div>
+
+        <div class="text-center mt-4">
+            <a class="btn btn-primary btn-lg w-100 w-md-auto" asp-page="/Login">Go to Login Page</a>
+        </div>
+    </div>
+</div>

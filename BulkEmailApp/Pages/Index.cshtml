@@ -1,0 +1,28 @@
+﻿
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+<div class="container mt-5">
+    <div class="hero">
+        <h1 class="display-5 mb-3">
+            Welcome to <span style="color:#4F46E5;">Bulk Email App</span>
+        </h1>
+        <p class="lead mb-3">
+            Easily send personalized emails to multiple recipients.
+        </p>
+        <p class="mb-4 text-muted">
+            Login with your SMTP credentials and start sending emails securely.
+        </p>
+        <a class="btn btn-primary btn-lg me-2" asp-page="/Login">Login</a>
+        @if (User.Identity?.IsAuthenticated ?? false)
+        {
+            <a class="btn btn-success btn-lg" asp-page="/Dashboard">Go to Dashboard</a>
+        }
+
+        <a class="btn btn-secondary btn-lg" asp-page="/UserGuide">📘 User Guide</a>
+    </div>
+</div>
+
+

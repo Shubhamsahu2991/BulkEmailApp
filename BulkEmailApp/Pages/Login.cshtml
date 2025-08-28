@@ -1,0 +1,105 @@
+﻿@page
+@model LoginModel
+@{
+    ViewData["Title"] = "Login";
+}
+ 
+<div class="container mt-5">
+    <div class="card shadow-sm p-4">
+        <h2 class="text-center mb-4">🔒 Secure Login</h2>
+
+        @if (Model.ErrorMessage != null)
+        {
+            <div class="alert alert-danger">@Model.ErrorMessage</div>
+        }
+        @if (Model.SuccessMessage != null)
+        {
+            <div class="alert alert-success">@Model.SuccessMessage</div>
+        }
+
+        <form method="post" id="otpForm">
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input class="form-control" asp-for="Email" placeholder="you@example.com" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">SMTP Password (App Password)</label>
+                <input type="password" class="form-control" asp-for="Password" placeholder="••••••••" />
+            </div>
+
+            @if (Model.IsOtpGenerated)
+            {
+                <div class="mb-3">
+                    <label class="form-label">Enter OTP</label>
+                    <input class="form-control" asp-for="OtpInput" placeholder="123456" />
+                </div>
+            }
+
+            <div class="d-flex">
+                @if (!Model.IsOtpGenerated)
+                {
+                    <button id="generateBtn" name="action" value="generate" class="btn btn-primary me-2">
+                        Generate OTP
+                    </button>
+                }
+                else
+                {
+                    <button name="action" value="verify" class="btn btn-success">
+                        Verify & Login
+                    </button>
+                }
+            </div>
+
+            <div class="mt-2" id="timerBox" style="display: none;">
+                ⏳ Please wait: <span id="timer">60</span> seconds
+            </div>
+        </form>
+    </div>
+</div>
+
+
+@section Scripts {
+    <script>
+        // Loader on form submit
+        document.getElementById("otpForm").addEventListener("submit", function () {
+            document.getElementById("loaderOverlay").style.display = "flex";
+        });
+
+        // Make timer globally available
+        let timer = 60;
+        let timerInterval = null;
+
+        function startTimer() {
+            const btn = document.getElementById('generateBtn');
+            if (btn) {
+                document.getElementById('timerBox').style.display = 'block';
+                btn.disabled = true;
+
+                timerInterval = setInterval(() => {
+                    timer--;
+                    document.getElementById('timer').innerText = timer;
+
+                    if (timer <= 0) {
+                        clearInterval(timerInterval);
+                        btn.disabled = false;
+                        document.getElementById('timerBox').style.display = 'none';
+                        timer = 60;
+                    }
+                }, 1000);
+            }
+        }
+
+        // Auto-start timer if server says OTP was generated
+        window.onload = function() {
+        @if (Model.IsOtpGenerated && Model.OtpCooldownLeft > 0)
+        {
+            <text>
+                    timer = @Model.OtpCooldownLeft;
+                    startTimer();
+            </text>
+        }
+        }
+    </script>
+}
+
+

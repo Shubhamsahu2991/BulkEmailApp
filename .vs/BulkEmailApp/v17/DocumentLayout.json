@@ -1,0 +1,453 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Aaa\\BulkEmailApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\modal\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\modal\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\dashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\dashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\modal\\emaillog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\modal\\emaillog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\userguide.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\userguide.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\userguide.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\userguide.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\services\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\services\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\properties\\publishprofiles\\folderprofile.pubxml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\properties\\publishprofiles\\folderprofile.pubxml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\services\\smtphelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\services\\smtphelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|d:\\aaa\\bulkemailapp\\bulkemailapp\\wwwroot\\lib\\bootstrap\\license||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F73D2F34-C0A4-4FA0-A11D-B41CED865F88}|BulkEmailApp\\BulkEmailApp.csproj|solutionrelative:bulkemailapp\\wwwroot\\lib\\bootstrap\\license||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmailLog.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Modal\\EmailLog.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Modal\\EmailLog.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Modal\\EmailLog.cs",
+              "RelativeToolTip": "BulkEmailApp\\Modal\\EmailLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T12:50:48.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Modal\\User.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Modal\\User.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Modal\\User.cs",
+              "RelativeToolTip": "BulkEmailApp\\Modal\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T12:50:22.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BulkEmailApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T12:49:39.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Login.cshtml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Login.cshtml",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Login.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T19:11:32.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Login.cshtml.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAIwGsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T19:16:17.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\appsettings.json",
+              "RelativeDocumentMoniker": "BulkEmailApp\\appsettings.json",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\appsettings.json",
+              "RelativeToolTip": "BulkEmailApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-09T06:13:52.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T19:10:59.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cshtml.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Dashboard.cshtml.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Dashboard.cshtml.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Dashboard.cshtml.cs",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Dashboard.cshtml.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAUwLQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T19:17:03.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Dashboard.cshtml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Dashboard.cshtml",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Dashboard.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwDsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T19:12:03.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserGuide.cshtml.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\UserGuide.cshtml.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\UserGuide.cshtml.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\UserGuide.cshtml.cs",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\UserGuide.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:17:57.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserGuide.cshtml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\UserGuide.cshtml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\UserGuide.cshtml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\UserGuide.cshtml",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\UserGuide.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwBYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T05:55:38.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailTemplates.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Services\\EmailTemplates.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Services\\EmailTemplates.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Services\\EmailTemplates.cs",
+              "RelativeToolTip": "BulkEmailApp\\Services\\EmailTemplates.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T11:47:54.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Program.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Program.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Program.cs",
+              "RelativeToolTip": "BulkEmailApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T19:14:50.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BulkEmailApp\\appsettings.Development.json",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\appsettings.Development.json",
+              "RelativeToolTip": "BulkEmailApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-08T12:44:41.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FolderProfile.pubxml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "RelativeToolTip": "BulkEmailApp\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-07-07T11:08:34.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T19:17:33.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "BulkEmailApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-06T07:57:57.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SmtpHelper.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Services\\SmtpHelper.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Services\\SmtpHelper.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Services\\SmtpHelper.cs",
+              "RelativeToolTip": "BulkEmailApp\\Services\\SmtpHelper.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAASwFwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T09:19:41.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Error.cshtml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Error.cshtml",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-06T07:51:24.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "BulkEmailApp\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "BulkEmailApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAYwFcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-05T20:38:17.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Logout.cshtml.cs",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Logout.cshtml.cs",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T19:16:45.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Logout.cshtml",
+              "RelativeDocumentMoniker": "BulkEmailApp\\Pages\\Logout.cshtml",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\Pages\\Logout.cshtml",
+              "RelativeToolTip": "BulkEmailApp\\Pages\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T19:11:45.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LICENSE",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "RelativeDocumentMoniker": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "RelativeToolTip": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-05T20:43:13.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "RelativeToolTip": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-05T20:43:18.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "bootstrap-utilities.css",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeDocumentMoniker": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "RelativeToolTip": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-05T20:43:29.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "bootstrap-reboot.css",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeDocumentMoniker": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "RelativeToolTip": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-05T20:43:30.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "bootstrap-grid.css",
+              "DocumentMoniker": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeDocumentMoniker": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ToolTip": "D:\\Aaa\\BulkEmailApp\\BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "RelativeToolTip": "BulkEmailApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-05T20:43:30.797Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
